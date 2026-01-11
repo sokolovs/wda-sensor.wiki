@@ -36,5 +36,5 @@ apex_config:
   stroke:
     width: 2
 ```
-Where **wda_sensor_graph** is the name of the sensor containing the curve data. It has an related icon 
+Where **wda_sensor_graph** is the entity ID of the sensor containing the curve data. It has an related icon 
 <img width="35" height="29" alt="image" src="https://github.com/user-attachments/assets/043614a2-8d55-44e6-842c-15061351c650" />.
