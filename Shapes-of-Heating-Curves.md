@@ -1,6 +1,7 @@
 You can control the shape of the heating curve by adjusting the "Minimum Exponent" and "Maximum Exponent" parameters. The best way to understand their effect is to visualize example curves with different values for these parameters.
 
 When both the "Minimum Exponent" and "Maximum Exponent" parameters are set to values close to unity, the resulting relationship becomes nearly linear.
+
 <img width="524" height="378" alt="image" src="https://github.com/user-attachments/assets/7bb66724-04b9-4c3f-8a44-7ea7f8d7137c" />
 
 Setting both the "Minimum Exponent" and "Maximum Exponent" parameters to values less than 1 will result in a concave curve. The lower both values are, the more pronounced the concavity becomes.
