@@ -14,3 +14,7 @@ Increasing the difference between the "Minimum Exponent" and "Maximum Exponent" 
 <img width="524" height="378" alt="image" src="https://github.com/user-attachments/assets/f86ec1e3-f076-425a-af45-28ca0687e5f7" />
 <img width="524" height="378" alt="image" src="https://github.com/user-attachments/assets/743fbbec-184b-4cd9-bc97-6c749ac8b05c" />
 <img width="524" height="378" alt="image" src="https://github.com/user-attachments/assets/b41ada0b-7dd5-4419-8e64-98162b19d6cf" />
+
+## Guidelines for selecting the curve number and shape
+
+Based on your experience with manual heating system adjustments, you need to select 5-6 reference points. For each point, note the outdoor temperature and the corresponding heating system temperature you would typically set. The goal is to adjust the curve number and shape so that the calculated curve aligns with these reference points. This method serves as an excellent starting configuration.
