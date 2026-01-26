@@ -29,7 +29,7 @@ apex_config:
   yaxis:
     tickAmount: 8
     title:
-      text: Boiler Water temperature (°C)
+      text: Flow temperature (°C)
   tooltip:
     x:
       formatter: function(value) { return value; }
